@@ -1,6 +1,6 @@
 # Cindy
 
-Cindy is a student and she has heard from her friends about the possibility to setup a stake pool with Cardano Shelley. She would like to try this out. She needs to follow the steps like Cindy did.
+Cindy is a student and she has heard from her friends about the possibility to setup a stake pool with Cardano Shelley. She would like to try this out. She needs to follow the steps like Frank did.
 ![Cindy's action list](./images/cindy_action_list.png)
 
 ## 1. Build cardano-node executable files

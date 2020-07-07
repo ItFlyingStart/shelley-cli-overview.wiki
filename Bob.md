@@ -1,6 +1,7 @@
 # Bob
 
-Bob is a strong believer of Cardano and is an ADA hodler. He prefers to make use of the cryptocurrencies to pay for his purchases. 
+Bob is a strong believer of Cardano and is an ADA hodler. He prefers to make use of the cryptocurrencies to pay for his purchases.
+
 ![Bob's action list](./images/bob_action_list.png)
 
 ## 1. Create payment account

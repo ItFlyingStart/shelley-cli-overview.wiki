@@ -145,7 +145,7 @@ cp -avr configuration/ relay/
 cp -avr configuration/ block-one/
 ```
 
-He makes the next modification in `relay/configuration/topology.json`:
+She makes the next modification in `relay/configuration/topology.json`:
 ```
 {
   "Producers": [

@@ -1,5 +1,3 @@
-# Elina
-
 Elina is an investor and she would like to earn the passive income by staking her ADA. This is what she needs to do:
 ![Elina's action list](./images/elina_action_list.png)
 

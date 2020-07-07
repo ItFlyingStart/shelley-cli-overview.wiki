@@ -1,5 +1,3 @@
-# Alice
-
 Alice is a store owner and she accepts ADA as payment.
 ![Alice's action list](./images/alice_action_list.png)
 

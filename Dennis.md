@@ -1,5 +1,3 @@
-# Dennis
-
 Dennis has heard al lot of good things about Cardano and to learn more about Cardano project. His friend Bob has sent some ADA to him, which he will use to delegate his stake to the stake pool operated by Cindy.
 ![Dennis's action list](./images/dennis_action_list.png)
 

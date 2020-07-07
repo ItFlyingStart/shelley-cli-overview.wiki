@@ -1,5 +1,3 @@
-# Frank
-
 He wants to become a stake pool operator for Cardano Shelley.
 Here are the steps that he needs to carry out:
 ![Frank's action list](./images/frank_action_list.png)

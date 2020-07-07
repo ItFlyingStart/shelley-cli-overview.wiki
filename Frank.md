@@ -252,6 +252,7 @@ cardano-cli shelley node key-gen-VRF \
 ```
 
 His folder structure looks like this now:
+
 ![Frank's folder structure](./images/Frank_folder_structure.png)
 
 **Step 5**: Create operational certificates

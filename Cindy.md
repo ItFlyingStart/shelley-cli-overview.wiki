@@ -218,6 +218,7 @@ cardano-cli shelley node key-gen-VRF \
 ```
 
 Her folder structure looks like this now:
+
 ![Cindy's folder structure](./images/Cindy_folder_structure.png)
 
 **Step 5**: Create operational certificates

@@ -22,4 +22,6 @@ He is a fan of cryptocurrency and wants to pay his purchase with ADA.
 #### Cindy
 She is a student and she has heard from her friends about the possibility to setup a stake pool. She would like to try this out.
 
+> **_NOTE_**: _if the image is too small to see the details, then you can right-click on the image and select *Open image in new tab*. The original image version will be shown in a separate tab._
+
 ![Shelley's Playground Full](./images/shelley_playground_full.png)

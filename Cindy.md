@@ -184,7 +184,7 @@ cardano-node run \
     --topology relay/configuration/topology.json \
     --database-path relay/db \
     --socket-path relay/db/node.socket \
-    --host-addr 127.0.0.1 \
+    --host-addr 0.0.0.0 \
     --port 7500 \
     --config relay/configuration/config.json
 ```
